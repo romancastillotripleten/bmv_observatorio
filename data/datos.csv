@@ -1,0 +1,81 @@
+fecha,anio,ticker,empresa,sector,regimen_macro,nivel_desempeno,precio_apertura_mxn,precio_maximo_mxn,precio_minimo_mxn,precio_cierre_mxn,rendimiento_periodo_pct,volumen_acciones,valor_negociado_mm_mxn,razon_pe,rendimiento_dividendo_pct,tipo_cambio_usd_mxn,tasa_referencia_banxico_pct,miembro_ipc,paga_dividendo,alta_volatilidad
+2015-03-31,2015,AMXL,América Móvil,Telecomunicaciones,Expansion_Pre_Pandemia,Bajista,11.66,12.27,11.45,11.93,-5.09,28726211,342.7,29.01,2.42,15.2,3.0,True,True,False
+2015-03-31,2015,BIMBOA,Grupo Bimbo,Consumo Frecuente,Expansion_Pre_Pandemia,Lateral,49.63,52.68,48.64,50.8,-1.57,5681284,288.61,18.25,2.18,15.2,3.0,True,True,False
+2015-03-31,2015,CEMEXCPO,Cemex,Materiales,Expansion_Pre_Pandemia,Lateral,8.85,9.25,8.47,9.03,1.9,37412205,337.83,12.01,0.96,15.2,3.0,True,False,False
+2015-03-31,2015,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Expansion_Pre_Pandemia,Bajista,142.69,145.21,134.87,140.23,-10.64,6244305,875.64,22.47,2.2,15.2,3.0,True,True,True
+2015-03-31,2015,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Expansion_Pre_Pandemia,Alcista,131.45,136.66,123.11,128.67,8.93,1275090,164.07,24.21,4.16,15.2,3.0,True,True,True
+2015-03-31,2015,GFNORTEO,Grupo Financiero Banorte,Financiero,Expansion_Pre_Pandemia,Alcista,95.31,97.59,89.74,93.5,6.15,12509795,1169.67,16.25,4.95,15.2,3.0,True,True,False
+2015-03-31,2015,GMEXICOB,Grupo México,Materiales,Expansion_Pre_Pandemia,Lateral,50.37,50.89,49.09,50.44,2.75,14146256,713.54,13.87,4.06,15.2,3.0,True,True,False
+2015-03-31,2015,WALMEX*,Wal-Mart de México,Consumo Frecuente,Expansion_Pre_Pandemia,Lateral,42.23,43.45,40.13,41.75,-2.59,18601307,776.6,17.8,2.6,15.2,3.0,True,True,False
+2016-06-30,2016,AMXL,América Móvil,Telecomunicaciones,Expansion_Pre_Pandemia,Lateral,13.36,13.63,13.13,13.23,2.39,38462080,508.85,26.61,2.26,18.45,3.75,True,True,False
+2016-06-30,2016,BIMBOA,Grupo Bimbo,Consumo Frecuente,Expansion_Pre_Pandemia,Lateral,49.49,51.22,46.91,48.74,-2.58,7609047,370.86,14.48,1.79,18.45,3.75,True,True,False
+2016-06-30,2016,CEMEXCPO,Cemex,Materiales,Expansion_Pre_Pandemia,Lateral,9.0,9.48,8.82,9.16,-3.3,34332027,314.48,9.86,0.88,18.45,3.75,True,False,False
+2016-06-30,2016,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Expansion_Pre_Pandemia,Lateral,153.81,160.67,146.91,152.93,0.1,7469424,1142.3,21.94,2.24,18.45,3.75,True,True,False
+2016-06-30,2016,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Expansion_Pre_Pandemia,Alcista,157.41,163.5,152.04,153.8,8.68,2098524,322.75,24.69,3.19,18.45,3.75,True,True,True
+2016-06-30,2016,GFNORTEO,Grupo Financiero Banorte,Financiero,Expansion_Pre_Pandemia,Alcista,99.82,102.03,95.32,99.71,10.19,10575258,1054.46,11.14,5.13,18.45,3.75,True,True,True
+2016-06-30,2016,GMEXICOB,Grupo México,Materiales,Expansion_Pre_Pandemia,Bajista,68.91,69.38,66.4,68.45,-11.23,18818626,1288.13,16.51,4.95,18.45,3.75,True,True,True
+2016-06-30,2016,WALMEX*,Wal-Mart de México,Consumo Frecuente,Expansion_Pre_Pandemia,Lateral,48.36,51.72,47.79,49.55,4.49,23646023,1171.66,19.16,1.85,18.45,3.75,True,True,False
+2017-09-30,2017,AMXL,América Móvil,Telecomunicaciones,Expansion_Pre_Pandemia,Bajista,16.85,17.31,16.19,16.59,-7.98,37594677,623.7,23.14,3.36,18.15,7.0,True,True,False
+2017-09-30,2017,BIMBOA,Grupo Bimbo,Consumo Frecuente,Expansion_Pre_Pandemia,Alcista,51.93,53.85,49.67,52.03,8.9,7121551,370.53,17.05,2.16,18.15,7.0,True,True,True
+2017-09-30,2017,CEMEXCPO,Cemex,Materiales,Expansion_Pre_Pandemia,Lateral,10.71,11.43,10.39,10.94,1.53,37436833,409.56,14.24,0.98,18.15,7.0,True,False,False
+2017-09-30,2017,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Expansion_Pre_Pandemia,Alcista,184.36,188.77,182.03,185.66,6.87,7910835,1468.73,21.84,2.41,18.15,7.0,True,True,False
+2017-09-30,2017,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Expansion_Pre_Pandemia,Lateral,235.33,245.4,229.65,232.21,0.33,1662056,385.95,25.13,2.93,18.15,7.0,True,True,False
+2017-09-30,2017,GFNORTEO,Grupo Financiero Banorte,Financiero,Expansion_Pre_Pandemia,Bajista,120.13,121.93,114.36,117.73,-12.9,14199302,1671.68,12.52,3.78,18.15,7.0,True,True,True
+2017-09-30,2017,GMEXICOB,Grupo México,Materiales,Expansion_Pre_Pandemia,Lateral,63.92,67.33,61.11,65.32,3.02,16742273,1093.61,20.0,4.36,18.15,7.0,True,True,False
+2017-09-30,2017,WALMEX*,Wal-Mart de México,Consumo Frecuente,Expansion_Pre_Pandemia,Bajista,51.64,52.68,50.58,51.82,-12.42,20425559,1058.45,20.37,2.05,18.15,7.0,True,True,True
+2018-12-31,2018,AMXL,América Móvil,Telecomunicaciones,Expansion_Pre_Pandemia,Alcista,15.38,15.79,15.13,15.5,6.01,67633973,1048.33,34.26,3.19,19.65,8.25,True,True,True
+2018-12-31,2018,BIMBOA,Grupo Bimbo,Consumo Frecuente,Expansion_Pre_Pandemia,Alcista,68.19,71.15,66.57,69.56,8.76,8842887,615.11,13.72,1.69,19.65,8.25,True,True,True
+2018-12-31,2018,CEMEXCPO,Cemex,Materiales,Expansion_Pre_Pandemia,Lateral,10.36,10.64,9.93,10.22,-2.07,62264732,636.35,10.03,0.8,19.65,8.25,True,False,True
+2018-12-31,2018,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Expansion_Pre_Pandemia,Alcista,177.73,183.24,172.16,175.12,30.96,9819804,1719.64,22.05,1.84,19.65,8.25,True,True,True
+2018-12-31,2018,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Expansion_Pre_Pandemia,Lateral,216.28,226.24,211.89,219.25,3.84,2231325,489.22,20.92,3.91,19.65,8.25,True,True,True
+2018-12-31,2018,GFNORTEO,Grupo Financiero Banorte,Financiero,Expansion_Pre_Pandemia,Lateral,106.78,110.77,102.47,104.53,-4.42,18774926,1962.54,16.55,4.05,19.65,8.25,True,True,True
+2018-12-31,2018,GMEXICOB,Grupo México,Materiales,Expansion_Pre_Pandemia,Bajista,76.79,79.01,76.23,76.95,-10.4,18651570,1435.24,20.17,5.05,19.65,8.25,True,True,True
+2018-12-31,2018,WALMEX*,Wal-Mart de México,Consumo Frecuente,Expansion_Pre_Pandemia,Lateral,52.38,54.54,51.26,53.18,-2.17,23822276,1266.87,23.84,1.84,19.65,8.25,True,True,True
+2020-03-31,2020,AMXL,América Móvil,Telecomunicaciones,Choque_Y_Recuperacion,Lateral,12.6,13.34,12.34,12.82,1.52,61876943,793.26,23.26,3.03,23.4,6.5,True,True,True
+2020-03-31,2020,BIMBOA,Grupo Bimbo,Consumo Frecuente,Choque_Y_Recuperacion,Bajista,41.51,44.03,40.63,42.31,-15.13,17830692,754.42,17.62,1.8,23.4,6.5,True,True,True
+2020-03-31,2020,CEMEXCPO,Cemex,Materiales,Choque_Y_Recuperacion,Bajista,8.91,9.2,8.55,9.11,-5.08,85549928,779.36,13.84,0.83,23.4,6.5,True,False,True
+2020-03-31,2020,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Choque_Y_Recuperacion,Lateral,147.39,148.34,142.95,146.82,-4.42,13423323,1970.81,16.62,2.09,23.4,6.5,True,True,True
+2020-03-31,2020,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Choque_Y_Recuperacion,Lateral,202.74,210.66,197.9,202.54,0.05,3919775,793.91,30.46,3.43,23.4,6.5,True,True,True
+2020-03-31,2020,GFNORTEO,Grupo Financiero Banorte,Financiero,Choque_Y_Recuperacion,Alcista,95.22,99.11,90.75,93.78,10.86,18776876,1760.9,12.52,4.63,23.4,6.5,True,True,True
+2020-03-31,2020,GMEXICOB,Grupo México,Materiales,Choque_Y_Recuperacion,Bajista,53.04,55.16,52.45,54.2,-9.31,22643868,1227.3,19.0,3.74,23.4,6.5,True,True,True
+2020-03-31,2020,WALMEX*,Wal-Mart de México,Consumo Frecuente,Choque_Y_Recuperacion,Bajista,41.13,42.06,39.12,40.75,-5.12,50025496,2038.54,17.54,2.65,23.4,6.5,True,True,True
+2021-06-30,2021,AMXL,América Móvil,Telecomunicaciones,Choque_Y_Recuperacion,Lateral,19.31,19.58,18.84,19.16,4.52,43100478,825.81,26.4,3.15,19.85,4.25,True,True,False
+2021-06-30,2021,BIMBOA,Grupo Bimbo,Consumo Frecuente,Choque_Y_Recuperacion,Bajista,68.71,71.1,66.51,68.41,-5.46,7509190,513.7,13.83,1.68,19.85,4.25,True,True,False
+2021-06-30,2021,CEMEXCPO,Cemex,Materiales,Choque_Y_Recuperacion,Lateral,12.5,13.14,12.05,12.64,3.98,58794256,743.16,9.43,0.99,19.85,4.25,True,False,False
+2021-06-30,2021,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Choque_Y_Recuperacion,Alcista,185.69,194.12,183.05,189.22,9.12,6473065,1224.83,19.65,1.59,19.85,4.25,True,True,True
+2021-06-30,2021,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Choque_Y_Recuperacion,Alcista,288.99,292.9,274.76,286.07,11.21,1614191,461.77,23.88,3.76,19.85,4.25,True,True,True
+2021-06-30,2021,GFNORTEO,Grupo Financiero Banorte,Financiero,Choque_Y_Recuperacion,Lateral,132.03,138.81,128.29,135.37,2.93,11985901,1622.53,11.76,4.41,19.85,4.25,True,True,False
+2021-06-30,2021,GMEXICOB,Grupo México,Materiales,Choque_Y_Recuperacion,Lateral,87.24,90.74,85.33,86.68,-4.2,21536907,1866.82,14.74,3.52,19.85,4.25,True,True,False
+2021-06-30,2021,WALMEX*,Wal-Mart de México,Consumo Frecuente,Choque_Y_Recuperacion,Bajista,58.69,60.78,57.33,59.25,-8.15,24256214,1437.18,27.83,2.5,19.85,4.25,True,True,False
+2022-09-30,2022,AMXL,América Móvil,Telecomunicaciones,Nearshoring_Y_Tasas,Lateral,19.18,19.71,18.24,19.03,4.56,48919725,930.94,25.55,2.44,20.15,9.25,True,True,True
+2022-09-30,2022,BIMBOA,Grupo Bimbo,Consumo Frecuente,Nearshoring_Y_Tasas,Alcista,75.16,79.07,73.6,75.7,16.23,8459345,640.37,12.46,1.49,20.15,9.25,True,True,True
+2022-09-30,2022,CEMEXCPO,Cemex,Materiales,Nearshoring_Y_Tasas,Lateral,13.13,13.78,13.05,13.42,1.44,49150272,659.6,13.14,0.88,20.15,9.25,True,False,True
+2022-09-30,2022,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,199.77,205.86,196.18,199.36,-3.74,10256726,2044.78,18.69,1.82,20.15,9.25,True,True,True
+2022-09-30,2022,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Nearshoring_Y_Tasas,Bajista,269.4,274.5,257.61,264.06,-14.57,2708825,715.29,24.46,3.82,20.15,9.25,True,True,True
+2022-09-30,2022,GFNORTEO,Grupo Financiero Banorte,Financiero,Nearshoring_Y_Tasas,Lateral,137.84,142.41,133.52,137.71,4.49,18876260,2599.45,17.66,4.2,20.15,9.25,True,True,True
+2022-09-30,2022,GMEXICOB,Grupo México,Materiales,Nearshoring_Y_Tasas,Alcista,96.28,98.35,91.15,93.98,6.1,22177063,2084.2,15.21,5.1,20.15,9.25,True,True,True
+2022-09-30,2022,WALMEX*,Wal-Mart de México,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,59.91,61.96,57.32,61.17,2.68,27788827,1699.84,21.44,1.95,20.15,9.25,True,True,True
+2023-12-31,2023,AMXL,América Móvil,Telecomunicaciones,Nearshoring_Y_Tasas,Lateral,20.76,21.39,20.09,20.36,4.71,41958132,854.27,29.92,2.79,16.95,11.25,True,True,False
+2023-12-31,2023,BIMBOA,Grupo Bimbo,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,79.22,81.8,76.2,80.48,-0.41,9666884,777.99,12.3,1.82,16.95,11.25,True,True,False
+2023-12-31,2023,CEMEXCPO,Cemex,Materiales,Nearshoring_Y_Tasas,Lateral,16.57,17.25,15.79,16.5,-2.14,33596987,554.35,15.06,0.96,16.95,11.25,True,False,False
+2023-12-31,2023,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Nearshoring_Y_Tasas,Alcista,214.05,216.46,204.63,214.71,7.86,8071741,1733.08,21.56,2.2,16.95,11.25,True,True,False
+2023-12-31,2023,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Nearshoring_Y_Tasas,Lateral,306.37,320.57,298.62,307.0,2.26,1664793,511.09,27.42,3.13,16.95,11.25,True,True,False
+2023-12-31,2023,GFNORTEO,Grupo Financiero Banorte,Financiero,Nearshoring_Y_Tasas,Lateral,143.09,145.59,140.14,144.65,2.44,11788519,1705.21,11.28,4.27,16.95,11.25,True,True,False
+2023-12-31,2023,GMEXICOB,Grupo México,Materiales,Nearshoring_Y_Tasas,Alcista,105.92,109.65,100.33,104.61,9.38,18649718,1950.95,16.52,4.89,16.95,11.25,True,True,True
+2023-12-31,2023,WALMEX*,Wal-Mart de México,Consumo Frecuente,Nearshoring_Y_Tasas,Alcista,64.56,67.01,62.02,65.27,9.13,28658930,1870.57,17.98,2.74,16.95,11.25,True,True,True
+2024-06-30,2024,AMXL,América Móvil,Telecomunicaciones,Nearshoring_Y_Tasas,Bajista,20.0,20.34,19.62,20.22,-5.06,46752145,945.33,35.01,3.44,18.3,11.0,True,True,True
+2024-06-30,2024,BIMBOA,Grupo Bimbo,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,79.12,82.38,78.63,80.69,1.76,13035754,1051.85,17.83,1.58,18.3,11.0,True,True,True
+2024-06-30,2024,CEMEXCPO,Cemex,Materiales,Nearshoring_Y_Tasas,Lateral,15.92,16.3,15.5,16.1,-4.65,48148667,775.19,12.86,0.63,18.3,11.0,True,False,True
+2024-06-30,2024,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,199.91,206.45,195.31,203.4,-0.65,9807262,1994.8,19.98,1.78,18.3,11.0,True,True,True
+2024-06-30,2024,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Nearshoring_Y_Tasas,Bajista,326.11,337.62,323.13,331.38,-5.76,2487676,824.37,27.84,3.01,18.3,11.0,True,True,True
+2024-06-30,2024,GFNORTEO,Grupo Financiero Banorte,Financiero,Nearshoring_Y_Tasas,Lateral,148.77,155.18,147.94,151.46,4.73,13732876,2079.98,15.62,5.43,18.3,11.0,True,True,True
+2024-06-30,2024,GMEXICOB,Grupo México,Materiales,Nearshoring_Y_Tasas,Lateral,104.18,105.33,103.26,104.76,-0.44,15902294,1665.92,15.03,5.15,18.3,11.0,True,True,True
+2024-06-30,2024,WALMEX*,Wal-Mart de México,Consumo Frecuente,Nearshoring_Y_Tasas,Alcista,60.59,64.47,59.58,62.13,7.35,37818826,2349.68,25.64,1.73,18.3,11.0,True,True,True
+2025-09-30,2025,AMXL,América Móvil,Telecomunicaciones,Nearshoring_Y_Tasas,Alcista,20.67,22.07,20.09,21.18,7.78,55859701,1183.11,35.33,3.29,19.4,8.5,True,True,False
+2025-09-30,2025,BIMBOA,Grupo Bimbo,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,92.81,95.34,88.85,90.86,-3.21,7252100,658.93,17.47,1.52,19.4,8.5,True,True,False
+2025-09-30,2025,CEMEXCPO,Cemex,Materiales,Nearshoring_Y_Tasas,Alcista,16.06,16.82,15.78,16.21,15.34,32631451,528.96,14.83,0.93,19.4,8.5,True,False,True
+2025-09-30,2025,FEMSAUBD,Fomento Económico Mexicano,Consumo Frecuente,Nearshoring_Y_Tasas,Alcista,234.06,238.5,226.86,235.0,9.85,7710129,1811.88,14.17,1.62,19.4,8.5,True,True,True
+2025-09-30,2025,GAPB,Grupo Aeroportuario del Pacífico,Industrial,Nearshoring_Y_Tasas,Lateral,348.17,356.91,334.18,353.88,-2.01,1898964,672.01,22.08,3.36,19.4,8.5,True,True,False
+2025-09-30,2025,GFNORTEO,Grupo Financiero Banorte,Financiero,Nearshoring_Y_Tasas,Lateral,173.84,180.3,170.42,175.0,-2.77,12643284,2212.57,11.55,5.6,19.4,8.5,True,True,False
+2025-09-30,2025,GMEXICOB,Grupo México,Materiales,Nearshoring_Y_Tasas,Alcista,114.57,117.2,110.03,113.82,7.01,14397420,1638.71,17.86,4.73,19.4,8.5,True,True,False
+2025-09-30,2025,WALMEX*,Wal-Mart de México,Consumo Frecuente,Nearshoring_Y_Tasas,Lateral,68.64,70.69,65.28,67.42,1.13,19309307,1301.83,20.58,2.01,19.4,8.5,True,True,False
