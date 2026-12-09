@@ -1,4 +1,4 @@
-```markdown
+
 # 📈🇲🇽 Pulso Bursátil de la BMV (2015–2025) — Dashboard Interactivo
 
 > **"Transformar datos financieros históricos en decisiones visuales claras es una de las habilidades más valiosas en el análisis de datos moderno."**
@@ -90,7 +90,5 @@ streamlit run app.py
 
 
 Una vez que cargue en tu navegador, podrás interactuar con los filtros y explorar los gráficos en tiempo real. ¡Mucho éxito construyendo y compartiendo tu portafolio de datos! 🌟
-
-```
 
 ```
