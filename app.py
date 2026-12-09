@@ -6,7 +6,7 @@ import streamlit as st
 # 1. Configuración general de la página
 # ---------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Dashboard BMV (2015–2025)",
+    page_title="Dashboard Bolsa Mexicana de Valores (2015–2025)",
     page_icon="🇲🇽",
     layout="wide",
 )
